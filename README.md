@@ -6,7 +6,7 @@
 
 | 平台 | 題號 | 題目名稱 | 演算法/主題 | 難度 | 解答連結 |
 
-| UVa | 108 | Maximum Sum | 動態規劃 | 3_star | [前往解答]()
+| UVa | 108 | Maximum Sum | 動態規劃 | 3_star | [前往解答](./UVa/Dynamic_Programming(動態規劃)/UVa-108-Maximum_Sum/)
 | UVa | 151 | Power Crisis | 數論 | 3_star | [前往解答](./CPE_Practice/3star/UVa-151-Power_Crisis/)
 
 
