@@ -6,6 +6,7 @@
 
 | 平台 | 題號 | 題目名稱 | 演算法/主題 | 難度 | 解答連結 |
 
+| UVa | 151 | Power Crisis | 數論 | 3_star | [前往解答](./CPE_Practice/3star/UVa%20151%20-%20Power%20Crisis/)
 
 
 
