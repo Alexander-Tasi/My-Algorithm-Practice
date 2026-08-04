@@ -13,6 +13,7 @@
 | UVa | 673 | Parentheses Balance | Stack 括號匹配 | 2 star | [前往解答](./CPE_Practice/2_star/UVa-673-Parentheses_Balance(括號匹配)) |
 | UVa | 11286 | Conformity | Hash Map / 組合次數統計 | 2 star | [前往解答](./CPE_Practice/2_star/UVa-11286-Conformity) |
 | UVa | 151 | Power Crisis | 模擬 / 約瑟夫環 (Josephus Problem) | 3 star | [前往解答](./CPE_Practice/3_star/UVa-151-Power_Crisis) |
+| LeetCode | 146 | LRU Cache(Least Recently Used) Cache | hash map, doubly linked list | medium | [前往解答](./LeetCode/Medium/Medium-146-LRU_Cache(Least_Recently_Used)%20Cache/)
 | LeetCode | 208 | Implement Trie (Prefix Tree) | 字典樹 (Trie) 實作 | Medium | [前往解答](./LeetCode/Medium/Medium-208-Implement_Trie(Prefix_Tree)) |
 
 ---
