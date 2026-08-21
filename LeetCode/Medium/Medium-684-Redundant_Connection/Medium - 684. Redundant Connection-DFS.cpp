@@ -37,7 +37,7 @@ public:
             vector<bool> visited(n+1, false);
 
             // Run DFS if both u and v are already present in the graph
-            if(!adj[u].empty() && !adj[v].empty){
+            if(!adj[u].empty() && !adj[v].empty(){
 
                 // If a path already exists between u and v BEFORE adding this edge,
                 // adding this edge will definitely create a cycle
