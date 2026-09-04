@@ -14,7 +14,7 @@ int current_board[8];
 // Checks if placing a queen at 'c' and 'r' conflicts with previously placed queens.
 bool isSafe(int c, int r){
 
-    for(int pre_c = 0; int pre_c < c; pre_c++){
+    for(int pre_c = 0; pre_c < c; pre_c++){
 
         int pre_r = current_board[pre_c];
 
