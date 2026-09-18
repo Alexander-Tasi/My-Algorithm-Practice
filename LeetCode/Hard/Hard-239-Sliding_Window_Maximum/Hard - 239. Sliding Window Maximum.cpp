@@ -6,7 +6,7 @@ using namespace std;
 class Solution{
 public:
     vector<int> maxSlidingWindow(vector<int>& num, int k){
-        vector<int> reault;
+        vector<int> result;
         // A double-ended queue to store the 'index' of the element, not the value
 
         deque<int> dq;
